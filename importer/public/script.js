@@ -184,6 +184,8 @@ function onTableFormSubmit(event) {
   const formData = new FormData(event.target);
   const dataSourceDetails = mapDataSourceDetails(formData);
 
+  showNotification(null, "Enviando para Notion!", "Aguarde um momento.");
+
   fetch(`${SERVER_URL}/api/data_sources`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
