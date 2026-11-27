@@ -54,10 +54,11 @@ function mapData(row) {
 
 function updateTableFooter() {
   const tableFooterTotal = document.getElementById("tableFooterTotal");
-  tableFooterTotal.innerHTML = csvDataList.reduce(
-    (acc, { value }) => (acc += value),
-    0,
-  );
+  tableFooterTotal.innerHTML =
+    csvDataList.reduce(
+      (acc, { value }) => (acc += Math.round(value * 100)),
+      0,
+    ) / 100;
 }
 
 function updateTableBody() {
