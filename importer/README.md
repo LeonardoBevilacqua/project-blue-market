@@ -22,6 +22,7 @@
 ### Getting Started
 
 Use the command `node --watch --env-file=.env main.js` to start the server, with hot reload and environment secrets. The secret is the Notion's Personal Access Token: `PAT=MY_TOKEN`.
+We can also use `PAT=MY_TOKEN nix run`, or `PAT=MY_TOKEN nix run "github:leonardoBevilacqua/project-blue-market?dir=importer"`, if nix is available.
 
 ## Integration
 
