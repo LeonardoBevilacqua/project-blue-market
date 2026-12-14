@@ -181,6 +181,7 @@ function mapDataSourceDetails(formData) {
 /** @param {SubmitEvent} event */
 function onTableFormSubmit(event) {
   event.preventDefault();
+  if (!confirm("Deseja salvar no notion?")) return;
 
   const formData = new FormData(event.target);
   const dataSourceDetails = mapDataSourceDetails(formData);

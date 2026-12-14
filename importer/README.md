@@ -18,6 +18,11 @@
 - [x] Final: CSS.
 - [x] Create notification system to inform if saved or failed.
 - [ ] Allow to change databases.
+- Fixes:
+    - [ ] Sort all as lowercase or uppercase. This will fix items separated by case.
+    - [x] Show confirmation when trying to save.
+    - [ ] Include quantity in the total calculation.
+    - [ ] Handle and PAT is not valid.
 
 ### Getting Started
 
